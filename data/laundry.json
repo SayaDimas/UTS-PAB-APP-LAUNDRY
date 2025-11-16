@@ -1,0 +1,60 @@
+{
+  "laundryServices": [
+    {
+      "id": 1,
+      "name": "Cuci Reguler",
+      "price": 15000,
+      "duration": "2 hari",
+      "description": "Layanan cuci reguler dengan detergen berkualitas",
+      "image": "wash-foto.png"
+    },
+    {
+      "id": 2,
+      "name": "Cuci Express",
+      "price": 25000,
+      "duration": "6 jam",
+      "description": "Layanan cuci cepat selesai dalam 6 jam",
+      "image": "wash-foto.png"
+    },
+    {
+      "id": 3,
+      "name": "Dry Cleaning",
+      "price": 35000,
+      "duration": "3 hari",
+      "description": "Layanan dry cleaning untuk pakaian khusus",
+      "image": "dry-cleaning.png"
+    },
+    {
+      "id": 4,
+      "name": "Setrika Saja",
+      "price": 10000,
+      "duration": "1 hari",
+      "description": "Layanan setrika tanpa cuci",
+      "image": "iron.png"
+    },
+    {
+      "id": 5,
+      "name": "Cuci Karpet",
+      "price": 50000,
+      "duration": "4 hari",
+      "description": "Layanan cuci karpet profesional",
+      "image": "power-washing.png"
+    },
+    {
+      "id": 6,
+      "name": "Cuci Sepatu",
+      "price": 30000,
+      "duration": "3 hari",
+      "description": "Layanan cuci sepatu khusus",
+      "image": "poolish.png"
+    }
+  ],
+  "promotions": [
+    {
+      "id": 1,
+      "title": "Promo Spesial!",
+      "description": "Dapatkan diskon 20% untuk pembelian pertama",
+      "validUntil": "2024-12-31"
+    }
+  ]
+}
